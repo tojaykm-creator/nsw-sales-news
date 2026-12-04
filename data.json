@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:00:45.637633+00:00",
+ "updated": "2026-12-04T14:56:35.285738+00:00",
  "items": [
   {
    "title": "IONIQ 5: All-new. All-electric. All-awarded | Hyundai News | Hyundai Australia",
@@ -58,6 +58,18 @@
    "cat": "trade_flow",
    "stage": "",
    "amount": "$136bn",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Australia's current-account gap widens to A$37.7B as data centre imports jump 84%",
+   "ko": "호주의 경상수지 적자가 377억 호주 달러로 확대되며 데이터 센터 수입이 84% 급증",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXowYl9GXzhKTDhKMXI2VmtwVkIta0VWenpmNFVSOTNwWktsbHZZNW1aS2s0ZkVEcDgwWmo4NEV0WFFlSmd6VDhpVURDZHE0ZTlfUmp1OWRsaDBmcU9WZzVqdGQ2THZBdmRqTWRDNThEY1BxbU9vX25FUEtMckZvSWV5RWo4NmJDTDBkWTJncnRISmhwSlRBWkdmWmZwNzg?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-01T05:02:19+00:00",
+   "cat": "trade_flow",
+   "stage": "",
+   "amount": "A$37.7B",
    "region": "",
    "v": 3
   },
@@ -1319,54 +1331,6 @@
    "stage": "",
    "amount": "",
    "region": "",
-   "v": 3
-  },
-  {
-   "title": "800 new jobs created as Woolworths prepares to open next-generation distribution centre",
-   "ko": "Woolworths가 차세대 유통 센터 개장을 준비하면서 800개의 신규 일자리가 창출되었습니다.",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdVUxSG9KWHZzd2pPTXNESkxIZi1CQllERC1PRG0wOW94eUdNQnJHRER6TjJWRjBxOEgtbXhhTU9Qd2kzUjVJdkpqRGhoQzlJYV90UGtFN0xaTVJZZmN0ejUzU2Q1OHMweEY4bVFCVUpRUmxZd2NoUWZ4SGVrQVVXVjUtWGV6UVIxWnoxcUVVWlNwcFl3bV83VlludER6b2VvLWtmd2kxdWNjbE9JNF80R2RCVTZnakM0a001STJiZ3cyalpabUZTY0pWdXJYSW9fYnlBdXVudzk1aEU2bW9Jb1d4aDRyRjI5R2RZaFV6RGowNktRQnZiY2lVazIwV3lSeGZzNnZtbC1yb2hPY0U4RnVtT2ctRXdSenNIQmItNE5kbUxNZnlXc0M0bWhyMnFiajNWdHV2a18?oc=5",
-   "source": "Woolworths Group",
-   "date": "2026-11-04T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Amway Opens $2.9 Million Automated Warehouse in Australia",
-   "ko": "암웨이, 호주에 290만 달러 규모의 자동화 창고 개장",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjJjMGwwYldWZ1JFSGN1a3M0aXNTZ2VlOEZ5ZXMwcGJONjZ0clFLNWllUlBKbGI5b3R5cGF1V3JOS2hpMWpScEJkbXNEZkxlSm5FaHBYd0tncTNhcjE0TFpDY3lscm9XUUptNDJpY1Z3cGU3Zzc2SWlpbVIxeWx5RjFHcnFWUFBqVm50NDFFWHZ5OGo4enlXWDhQQUFjcWJyOGN2OA?oc=5",
-   "source": "Direct Selling News",
-   "date": "2026-11-04T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "Completion",
-   "amount": "$2.9 Million",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Australia’s Surplus Heads for Decade-Low on Chip, Energy Imports",
-   "ko": "호주, 반도체·에너지 수입으로 10년 만에 최저 수준의 흑자 기록 전망",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnJqZGlXUUpfUUtaSWdBRUR5cnhXLWZpejZJN1hySDRLR0lVZ2tudEgxYzJvQmY5cGRwcFh0TXM5QnBPUUtrenBZZWhONG5UWDBxbUpYYVN4TlFMUy1sa2tqcGk3SDVuNXNDamNtbUxSR2lSZV92RHY3cE1nUTVSOUFUdUZ5cFg1UnIzNkJISFJSNVdQZC1KMFRQMGtNM3p5X0d1TXNVSzVGZElPSGxDT0VBdG8?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-11-04T08:00:00+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Amway invests $2.9 million in automated Sydney warehouse pickline",
-   "ko": "암웨이, 시드니 자동화 물류창고 피킹라인에 290만 달러 투자",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRi1rSU5mSHpkaFNUdzJ3NU82NHctMmFuUVl3RXFzNzdZV2J3N0ZMeURTNVVLdThnbWxYUlRWSXZpbTdqR3ROT1FGRHNXeW85LU9xdzU5VTB5c0dBTnZJbk8wN2hBZ0FMT2t3WXAzSDVaYlVaU1lzZnJvRVFSRVRhU1NzQlV6UzVfMUxPZmp1eWhMQ2tnNUE?oc=5",
-   "source": "Macau Business",
-   "date": "2026-11-04T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "$2.9 million",
-   "region": "Sydney",
    "v": 3
   }
  ]
