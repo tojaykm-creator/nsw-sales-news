@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:25:15.431017+00:00",
+ "updated": "2026-12-12T08:15:40.677993+00:00",
  "items": [
   {
    "title": "POSCO Holdings Completes Acquisition of Stakes in Two Australian Lithium Mines for approximately $765 Million",
@@ -71,6 +71,18 @@
    "stage": "",
    "amount": "",
    "region": "NSW",
+   "v": 3
+  },
+  {
+   "title": "FreightInsure launches new tools to unlock insurance revenue",
+   "ko": "FreightInsure, 보험 수익 창출을 위한 새로운 도구 출시",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnQzUXZ2Smx0WE9RcFFtR1B2Z1BEem54X1BKbUVHR0IxZ3A1ZXFCQmlFWjQwbHJ3dnBfclRQam94anF0ZC1QMDh1LURWWWpDbmpfeEhwS0ZTd2F5M0pVRHVfcGVNXzFVRWJybkZHOFQ1UGFCMEdfd0lYX0RkTjhRZWt4dW1IRHJoUDRzdy1Pak84YmRSMzJyaG1SWEViSW1mZkItag?oc=5",
+   "source": "Logistics Magazine - Australia",
+   "date": "2026-12-07T22:44:50+00:00",
+   "cat": "logistics",
+   "stage": "",
+   "amount": "",
+   "region": "",
    "v": 3
   },
   {
@@ -1114,102 +1126,6 @@
    "cat": "trade_flow",
    "stage": "",
    "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "The Australian industries set to gain from China’s surging imports",
-   "ko": "중국의 수입 급증으로 수혜를 볼 호주 산업",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUZMMGRQTlVIQXZjT2swZk9NcHIzeXVSb0EzYUhDZUdKTjB4UFBEZ3RnSHYxT1prNEFGMGRMclRhRks3X2liTWlESUVGVnFkdW5ZN2dIUnVqdHVYNFJlN3ZoQ3VKbW9nYTRyWGc0OUpvaXhWZmpkcFFSX1RsRkY3cnR0M0xfMGlTNmRsZklZajVMQW9aTHlvQTNBZHNaeFRGMDFpRFZWYw?oc=5",
-   "source": "Livewire Markets",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "‘Absolute fortune’: Microsoft meltdown stalls WA exports",
-   "ko": "‘엄청난 손실’: 마이크로소프트 시스템 다운으로 서호주 수출 중단",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcjRNTzN3UnNVZVZseGxDUXhLSHFxUlU4MlFtVFhwMm9WRHdHeVZ4ZFlRSFktcUlMdzNUTUdBdkptdDJ5ZmZ4NlZGa0xsTHFxOXBRSDhjemEyUDRkRG92SzZCSGh4TFhLM2JqTTdaMlJ3aWZaOWFPZXRqSmhCZk9uUlBqLUp1WlBIUDBlRkZKejd3Y0hlLWJWWnJPQ3pzbmFLVkV1U1JSeTVqS2VWd0o5QnhCXzJpQW5kRGlHRnBScmFYRTlnNkVFTDhhQmpaNEptVG5SVXAyTTBuNHQ0?oc=5",
-   "source": "The West Australian",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Strengthening Australia’s manufacturing supply chains",
-   "ko": "호주의 제조업 공급망 강화",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM1l2QkdQdUhrQjdYbFBkMkhmS1FDYkZOTzg2M0NkeWxIRjVTWkdKcHp0S3c1VzR6aEhnV054d3JYb3pfS0Q4UU1DcmY3YVZjZDZHYi1nS2ZPVU9MUld0TFVVckJmWjFTaXRkMGV0N3lodENRVWV3RVBGbUJpZW40MzN5cHZPaDF5NnBB?oc=5",
-   "source": "Manufacturers' Monthly",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Amway invests $2.9M in automated Sydney warehouse pickline",
-   "ko": "암웨이, 시드니 물류창고 자동화 피킹 라인에 290만 달러 투자",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXBTMzZRVTRUREQxdzRsdTV2REV4Q3MzSVBmbDk1RWdJeThYa0xMaHJkaHFzeXdMTml2VE44MEp6N2tkenZzVnlOeVp0WklIUXpNTGZEN01GMmRHTDFCTWdpemQ0TVY3SVR1U0J1MkNNeFpoNlVteU52cG56WG1NZDJYeGNCUGxISHdlWXNJVXkzdm9SQjF0aDFkX2NKV3N0MmNZ?oc=5",
-   "source": "Australian Manufacturing",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "$2.9M",
-   "region": "Sydney",
-   "v": 3
-  },
-  {
-   "title": "Australian red meat industry remains resilient as exports reach record high",
-   "ko": "호주 육류 산업, 수출이 사상 최고치를 기록하며 여전히 탄탄한 모습 유지",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWpPeVZVMEJONnExMG5mLXJOV0NMZkpuY2FtZWx4M1BzaXZ0MWZObjlfblliYmVmeUVlckRjalMtaTRyOHNuNVFQU0dMM0tzdzZJWHM0VVV6SS1xMzRKRkhIamhDMjlLTXVDaTM5RmNKVGV1OEpUTUNVVE1OYUIxS0VyV3RzNFVha1ZpaG1qcVRwOTdnZGxBcWs1VDdfTERvOGtNZGxiTVpIck9VbVpzdnpnWUxuZE1fcnFyOGY2bUdXalUxWEExTA?oc=5",
-   "source": "Meat & Livestock Australia",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Five US sales tax myths that could cost your export business dearly",
-   "ko": "수출 비즈니스에 큰 타격을 줄 수 있는 미국 판매세에 관한 5가지 오해",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWxrZVd5dHdnQjNxZXhaMW9ZWHJsclhkY2pqQjhzbmtOX1hFUnRraU1lYTh1dW5oVlY5YUR2X3F6R3ZvcXZ4c2tGc3ljcHNsRG1ZUDRsQWpMZ3RxNFlaWmxtc1dsU3pxd0wxUUthSHlZQ3g5YXE3bElXcE9RWEZTbldHTnhRc3BwTHp5WVhTN0ltd0JfYXVLdEhRbEJWRnh4NDB1NXR0OW9VOG96cFd0YQ?oc=5",
-   "source": "Inside Retail Australia",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Choi Won-ho says keeping Park Jeong-min cost Korea as Australia beats South Korea 8-7",
-   "ko": "최원호 감독, \"박정민 선수 기용으로 한국이 호주에 8-7로 패배했다\"고 말해",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QY2x5UlVKSGJuX09DdWh5RmZyOThTWVdCZGctM3U2VWdpUEpEYnZ3NEpnemR5YlVQNDlMcDN5TkpKNUkzT182cUg2bkhocXpqSDdWbVpEUlpHYzNDUkRzeUVIX3FVYUI1RlpwSDFTa0d6N09MSk1TNkgwcDlES3fSAZMBQVVfeXFMUGc5TE84QXN4VGJERUdPeXg0UkRET3lmaWdNa2p3QmhpSHN5UWFsdXEwQXg4Z0puQjFpXzNtQ0xfWW01YVJCZWNORWdvYkV0dGRSYUpBdHUteFNrSG50LS1wMzhEeFBfbS1kcklPcXZYcFpmMjk0VG9EMDNEQnFiZ1I2d0JjWDRuOEcyaUc3REZNc2FZ?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "korea",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Top politician claims Hyundai wanted to invest $1 billion in Aussie factory before deal was botched",
-   "ko": "고위 정치인이 현대차가 거래가 무산되기 전 호주 공장에 10억 달러를 투자하려 했다고 주장",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3lKMGExaUhSWFRkMU1oVGVxRThQWDc1Q3owNmJkUHYtSmtIRjdyYkRYR01Ra1VZdUVNd0hMYjlReXpJbzhBeEZvZDlDNy1hX0czbUVOcGRxSHU1MFVvbGVWRUU3WXFMUUNWN2NzM0VsbUh4aS1GN3RGTm9zeEN5R3A0UQ?oc=5",
-   "source": "WhichCar",
-   "date": "2026-11-12T08:00:00+00:00",
-   "cat": "korea",
-   "stage": "",
-   "amount": "$1 billion",
    "region": "",
    "v": 3
   }
