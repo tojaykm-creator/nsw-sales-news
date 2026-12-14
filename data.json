@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14T05:08:22.755041+00:00",
+ "updated": "2026-12-14T22:46:32.566322+00:00",
  "items": [
+  {
+   "title": "PUMA, Maersk open automated distribution centre in Melbourne",
+   "ko": "푸마(PUMA), 머스크(Maersk) 멜버른에 자동화 물류센터 오픈",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzJaWkkta0hmV2Nod2JnVDdsTFhwdDVyWFBrUTFBTGJTZ2ZxY1p2YVdmdFRNVDkxczVrWWkyWGVoai0tbDJXazJkaHpiMm1QVkNQZXZQVlViNmE0X2lNMldJMmNvb1hEaEJaY3M0Q0pGcGJRTld3WjZjV1pwa1c2N2tDOGtCblpaVmw1Q1lTdW1GTjdZV09N?oc=5",
+   "source": "Food Business Middle East & Africa",
+   "date": "2026-12-14T12:19:06+00:00",
+   "cat": "invest",
+   "stage": "",
+   "amount": "",
+   "region": "Melbourne",
+   "v": 3
+  },
   {
    "title": "Woolworths cyber attacks wipe $180m from sales as ecommerce remains offline",
    "ko": "울워스, 사이버 공격으로 인해 전자상거래 서비스 중단, 매출 1억 8천만 달러 감소",
@@ -22,6 +34,18 @@
    "cat": "trade",
    "stage": "",
    "amount": "$3,425",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Australia Minister Spotlights Korea Zinc at COP31 as 30-Year Local Investment Emerges as 'Decarbonization Model'",
+   "ko": "호주 장관, 30년 현지 투자 '탈탄소 모델'로 떠오르며 COP31에서 고려아연 주목",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6VWxwbTdseW9Cd1VMeFZiWVpoN0NMc3FKbkh4RkZING5kdy10X3AxZ3BwUkZMX3VhWGdnQ25hZWNrX2tBZC1iT1FtVVhmeFhka0JnV1d3NHlPcm1oelhtU0lpTWNkOEs0U1lJQXpHSlRheU5TREE?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-11T08:35:00+00:00",
+   "cat": "korea",
+   "stage": "",
+   "amount": "",
    "region": "",
    "v": 3
   },
@@ -91,6 +115,18 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVVQVUpVVmRqNlJmdm0wRHBTdzM0emVIUEFNNndFSmVDdGV3TEl3dnJLa0VPZEZNcGtCQV9NZlBybUQ1WmdFcllNb3Q4ekd2dlRJSmRacDFXSmdxaHh3X1R3VTF5bWlhSGtmVVdBelo1OTNfU3VtWGIzRkw0dVBodTNB?oc=5",
    "source": "Prime Mover",
    "date": "2026-12-10T01:41:56+00:00",
+   "cat": "logistics",
+   "stage": "",
+   "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Cleanup in aisle cyber: what the Woolworths hack means for freight contracts",
+   "ko": "통로 사이버 정리: Woolworths 해킹이 화물 계약에 미치는 영향",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHJHU3lrcGdHazdDMk5tUlppY1FCMDN5VUdjR2RhVlduM1JmYmppMjVFbUQ3dUQzTE5WdFdkU1lhNmtMRFAwbjdmNFhMRkVqeTlVM3ZXeW4tVXZDRlVrRXZGN1J4Yi1FTTVaWFo3OFVodnoweVlmeGMyWW1aeC1tWm92Tzk0YUFGc29LVGNianNVZFhtcFFoaEQ2a3F5RkppWFNQU3pSUWhyd9IBugFBVV95cUxOOGF0RXZmekNPcHBzTEhrbC1Lb2pPQ0V1a3lJeHpnRGRqaWJYckRPLXhsUlBZR3pQTnhfM3FqV1ZWLVZQX1BFYVBWTmVPRi1nbkt6N1REbGppU01nWmdIMC1INDMyb3Rtc2xULVlFZDhmWHNVVFN1aU84bzJfT1NHWGYzdWRkTGt4NXpYeW54Y0N1OFlaX01vcTJqQV9RMGwySzVfRTU5RHdsN2Y4SjlseDV2WWxPSG8yR0E?oc=5",
+   "source": "Daily Cargo News",
+   "date": "2026-12-09T04:39:04+00:00",
    "cat": "logistics",
    "stage": "",
    "amount": "",
@@ -1042,42 +1078,6 @@
    "cat": "retail",
    "stage": "",
    "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Trump to decide fate of Aussie lamb exports",
-   "ko": "호주산 양고기 수출의 운명을 결정할 트럼프",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaF9TYUVwRzh0ai1TbmtJRmd0d2V3MmdPZV9CR3hJZGFCRlJaUmpYSFNDU3NKVGI3bWJNM1E5bjZ3X3U0T3R5cXhlRjBpZXE0YzlrQWQ2RWpUTjhRdi1zbjg1Q01lZE9oV2VmX1ZPX3FBSEpQTC1oN3VGSlh5MmlFVGJWSXJyVEtFTHV2WVJlZVp3cnFkMGpkQ0M3cWZ4a0RmcWV1QzlZTmh3Q0VSQXRTdWxsUVBZNDNaUGd6alhDTVRURC1yUFR3QkdMTjZmckZwQ0E5SjJRaDJ6ZkhMNXRlZ2NCLU52bHVRajh0S1J3MlFqWFk1TXpxWA?oc=5",
-   "source": "The Courier Mail",
-   "date": "2026-11-14T08:00:00+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "US trade commission deadlocks on Aussie lamb import penalties",
-   "ko": "미국 무역위원회, 호주산 양고기 수입 제재에 대한 논의 교착 상태",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ3ZKRDVsRlpjdW1sb2JDQUE3S1BHaWstTFFtTG9sV2dVQ2FoTXlodnZkNEMtQ3VzVFVYREE2b21Ed2x6cFlXZnhKV25zcGZlRjVESXZRZXlhaEZjS3BQR3hOenl5VEVaelRmYW95RlJnZkRLZFZPb05uMnUtM3V6NWdnbWpuNmZ3c2VheVpENXU2dDAtUXFwU01LRmFmOGZKa1NRY1dZZWp6aWZEQXRWbVNhdWlYRkJqQ0RIbF90ZzBZNkFtVWhORElIcWFldTNrYXJvRnVYMk5tVWdxV0FoMElnWVVDOGowR2RZVkRObVpfSGNqZzMyQXNR?oc=5",
-   "source": "The Weekly Times",
-   "date": "2026-11-14T08:00:00+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "I quit my warehouse job and now make up to $15,000 a month teaching Aussies how to use ChatGPT - here's how it can cut household costs",
-   "ko": "저는 창고에서 일하던 직장을 그만두고 이제 호주인들에게 ChatGPT 사용법을 가르치며 한 달에 최대 $15,000를 벌고 있습니다. ChatGPT가 가계 비용을 어떻게 절감할 수 있는지 알아보겠습니다.",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVzJzb0IzVXRXRm5uN1dRemJ1X0VmeXBTc0N2RGY3OXNKd2g0TGhEdlhYeF9uNlRpNm5jSm0xZ2VDUmZ1ZWVuVFllRU1QbndqYmdtZ1pXMVFRXzdocVlxOWZlNklNMTMyd1RvcUpaNndHV0IweXlZeXpxYXZYWDdCelVYMWVRc3J6akZaR0UwSFdhLW5BQlhsWnRVdGloOHlhOUpEZGVvZ1RGcExP0gGyAUFVX3lxTE5OZHB4Q3MxMzlWY0tEVXh2aWpySkZocGh4Y0JjZmpWcGVMS2VjU3ZMNEN5UWVHQ2xKWUx1MVlJdXhUT1F2OHJPNWFHRWhER0ZCQW15Z1VBa3pkeGZlVUtnakNDRkNLYVdoUkowZWl5MWxTcDlNdGZGS0xiUGZ1MVpHRUZyNXRqclhONVhEVXlvTlU1S0JtY2p1NmtuNFk5aUdGNWxxYlkzUXBJdnBiajQ1T1E?oc=5",
-   "source": "Daily Mail",
-   "date": "2026-11-14T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "$15,000",
    "region": "",
    "v": 3
   }
