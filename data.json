@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:52:14.765231+00:00",
+ "updated": "2026-12-16T08:06:12.616616+00:00",
  "items": [
   {
    "title": "PUMA, Maersk open automated distribution centre in Melbourne",
@@ -11,6 +11,18 @@
    "stage": "",
    "amount": "",
    "region": "Melbourne",
+   "v": 3
+  },
+  {
+   "title": "Asahi starts Orchard Hills distribution centre in Sydney",
+   "ko": "아사히, 시드니에 오차드 힐스 유통 센터 개설",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejE4cGJvMFdqRVQzVFRJZ1UtRVQ4WUNGY25wYm9fTVBNSW5hNU1OX2lWSGtMQXlfWUc0bUZranB1d2pZVk1TWmc5N25nNlQ0a3ZyZEZwd2xWcmNRUTAwWWhGY3ZTMGplTzl2WmxoZUNrbmROSWVlTHBiVlJ5VTdEYkFOUVo0N3FGcF81SVFvZ21BYm9XZmc?oc=5",
+   "source": "Australia",
+   "date": "2026-12-14T00:57:31+00:00",
+   "cat": "invest",
+   "stage": "",
+   "amount": "",
+   "region": "Sydney",
    "v": 3
   },
   {
@@ -127,6 +139,18 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHJHU3lrcGdHazdDMk5tUlppY1FCMDN5VUdjR2RhVlduM1JmYmppMjVFbUQ3dUQzTE5WdFdkU1lhNmtMRFAwbjdmNFhMRkVqeTlVM3ZXeW4tVXZDRlVrRXZGN1J4Yi1FTTVaWFo3OFVodnoweVlmeGMyWW1aeC1tWm92Tzk0YUFGc29LVGNianNVZFhtcFFoaEQ2a3F5RkppWFNQU3pSUWhyd9IBugFBVV95cUxOOGF0RXZmekNPcHBzTEhrbC1Lb2pPQ0V1a3lJeHpnRGRqaWJYckRPLXhsUlBZR3pQTnhfM3FqV1ZWLVZQX1BFYVBWTmVPRi1nbkt6N1REbGppU01nWmdIMC1INDMyb3Rtc2xULVlFZDhmWHNVVFN1aU84bzJfT1NHWGYzdWRkTGt4NXpYeW54Y0N1OFlaX01vcTJqQV9RMGwySzVfRTU5RHdsN2Y4SjlseDV2WWxPSG8yR0E?oc=5",
    "source": "Daily Cargo News",
    "date": "2026-12-09T04:39:04+00:00",
+   "cat": "logistics",
+   "stage": "",
+   "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "WPE Freight Services welcomes new prime movers",
+   "ko": "WPE Freight Services, 새로운 트랙터 도입",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVRoWUwyYmhCcXZQMGNHM3ZQOWg0QlFFZnhUQ2dRd01rVTFTUmF6c2NFeVg0UWtqOWJsSXNfRElyczdmbklBMFJUbnRzMDlXNzJHQ1h4clMtVktmNkQzeGtxYlhXbll4QkxET3NxUS02ZW1rZGMyT3V2T1hpT19ibkhR?oc=5",
+   "source": "Prime Mover",
+   "date": "2026-12-09T04:38:02+00:00",
    "cat": "logistics",
    "stage": "",
    "amount": "",
@@ -1040,54 +1064,6 @@
    "source": "Industry Update",
    "date": "2026-11-16T16:06:29+00:00",
    "cat": "industry",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "This regional Bunnings warehouse has been rated the best in Victoria — check the full list to see where your local store ranks",
-   "ko": "이 지역 Bunnings 창고가 빅토리아주에서 최고로 평가되었습니다. 전체 목록을 확인하여 가까운 매장의 순위를 알아보세요.",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUhEYzlsaXRtOXppSnFndFY1RjRaSmVmTWNCUFRxMUJmLWdLTkliSFdZd05CblBSblpyY2ZZaWRGSWg2MEpOcFVEU3Y2VHFuclNLSlB4N0pUMnZVTjFqZ2s0RUNoUWlESEZyY2tIa21VbXFuTWhMZm5JUUZUSTJYTncxYjZ0LWs5ZU5Nc1lvMDNTT294TDdWUjNOS08?oc=5",
-   "source": "Secret Melbourne",
-   "date": "2026-11-16T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "",
-   "region": "Victoria",
-   "v": 3
-  },
-  {
-   "title": "KKR, Centennial Sell Brisbane Logistics Park to Warburg-Backed Hale for $76M",
-   "ko": "KKR, 센테니얼, 브리즈번 물류 단지를 워버그가 지원하는 헤일에 7,600만 달러에 매각",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVpuUmFXZEExb0dCTTFsQWQzUFBFaXRLc2tTb195WFhPWVB3M1lzZmRzcWVSWkJWdWtvc1I1R1lUSWtfTVVMaHpibnN2OXJlQzJiM29feklIWGxPLUp3T0c5S29sN3pCOTltVktKMy1vSWt3Nl84OVJubDhueHB6TFhNd1BKQjM2bC1QUzZtQ0VSallsUnFENE9rU1AwM0QxTVp1cE1obmlKX0w0ZHhvNVRsYkFHTHpOZXk5TVFERVdwdw?oc=5",
-   "source": "Mingtiandi",
-   "date": "2026-11-16T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "$76M",
-   "region": "Brisbane",
-   "v": 3
-  },
-  {
-   "title": "Australia's AI healthcare firm Heidi, Samsung Medical Center to jointly build Korean-ready AI documentation platform",
-   "ko": "호주의 AI 의료 기업 Heidi, 삼성서울병원과 협력하여 한국형 AI 문서화 플랫폼 구축",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa2gyOF9VVUlQRFF0aVFMTWlWSDdpWVNjUDJGQVR4N1VzQ0V2aVlOYzdVZWdBQmhTeHZuQ3FidDhPR0NOTHduZ3FpLTRIcjVCMFVRamRDUkFSV0ZUQXVhM2d4bXpjLXFOVmJISFkxVC00ZFlQM2ZkWG9SY253dllwRDhvZXhyRGItX2JNSEhKRnRWaHowLWNkdW4zSDU1aHAzaWpFd2dtamlBZUhTOEZSMFhzcjQ1WlcwUW9mUzFkMUloSTg0VFkwU2U1dEszUUVUT3RMYS1sR3pRNzNvZ3NRR0d6UWs?oc=5",
-   "source": "TNGlobal",
-   "date": "2026-11-16T08:00:00+00:00",
-   "cat": "korea",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Pet Circle overhauls national fulfilment network with Manhattan Associates",
-   "ko": "Pet Circle, Manhattan Associates와 함께 전국적인 주문 처리 네트워크를 전면 개편하다",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0VOM1k2YkdYVmlLM3lRdV9GcHp5cnFLcDRvam5HaVlkVk03UVZ0QXc5UTlMd3lQU01pYWg5QjFzdDREQXQ0S2dqRUZxbzlGMVhuZDd6VzZYR25yNVVtR2FhRTZkS3djQzhpbHV2OVJTUVhkemVHbC1vTUw5NE5UQllZN0hudUIzVDlRNFJhVE1GQUJXcFd6U3QwWWxneG53ekpvbHQ2MA?oc=5",
-   "source": "Mi-3.com.au.",
-   "date": "2026-11-15T23:27:39+00:00",
-   "cat": "retail",
    "stage": "",
    "amount": "",
    "region": "",
