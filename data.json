@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:21:53.544374+00:00",
+ "updated": "2026-12-17T15:09:02.859465+00:00",
  "items": [
   {
    "title": "Maersk Australia Lifts Warehouse Throughput 25 Per Cent With Zebra",
@@ -47,6 +47,18 @@
    "stage": "",
    "amount": "",
    "region": "Melbourne",
+   "v": 3
+  },
+  {
+   "title": "FOB Alumina Price in Western Australia Reaches USD 405/ton, Ocean Freight at USD 35.35/ton",
+   "ko": "서호주의 알루미나 FOB 가격, 톤당 405달러에 도달, 해상 운임은 톤당 35.35달러",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbkZjWlpKSnQ3T3dOWlJWOHhpTmZ2MnFqWXZScnZZZ0tpS2ZLOV80SmlfQVdjY0ZCbFlscUczSHNMQlFZeVdibzR4VWpHclM5OTd0dVcyQ2RsdVl6b04xSG5wLWdacjJrY01OUW5OT1ZHNlpzQ3pCd1FrUlBpeU4xaTNNTkM3U0p0SmtDaVVoYjVWbERTWmtKYmpmYk9uenZ6SUFvbU93NG40NThMYlNydDJrbWhROTVSMVA2Smp2ZnNHUGZMYjhlUGhHcXRBZnhPOHIzOEZkd1FrbGktLVREN1lWdWtkVGFWTW1zYkhNQUpDc1U?oc=5",
+   "source": "Shanghai Metals Market",
+   "date": "2026-12-14T08:07:00+00:00",
+   "cat": "logistics",
+   "stage": "",
+   "amount": "",
+   "region": "Western Australia",
    "v": 3
   },
   {
@@ -1016,66 +1028,6 @@
    "source": "Legal 500",
    "date": "2026-11-17T15:23:39+00:00",
    "cat": "invest",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Nearly $500k of underwater gear in limbo after shipping agent cancelled",
-   "ko": "운송 대행사가 취소한 후 약 50만 달러 상당의 수중 장비가 불확실한 상태에 놓임",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2ZYcDhBSkMtNWxxV0lWU3h3NjR4eGVHNU9hRC1YVnRIMGttbVFGQXJKRGlQZW13VDF1RG43QmlTUmt2cXd2aFBNOGJ3NmFzbkN2dW1objhfNnZINGlxanE3c0xxUFNxUVFxRzNFTnNnUVM3enZWaE5BZXRqQW9JRUFnZ000RXBENmpJcA?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "date": "2026-11-17T08:00:00+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "$500",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Warehouse worker steals $1,000 worth of Pokémon cards from packages",
-   "ko": "물류창고 직원이 소포에서 1,000달러 상당의 포켓몬 카드를 훔침",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMTJMOGc1eTJjbHE3bzU0SGI0VzdKdnNOaDFLbWRLOURJNnJjSkJ1bmd4YkwzZGtLVWNjenV0Q2IxLVBpVVBvYWVxeE1ZWGNYek9EZ2g2dEI1UFZ4OW1tN2NVNkdvN0xOOHUxWU9KM3FselZKcml4ZEdUVm5IaEVJNUlsWnpqbGRsZUt5eHZ6ZzJHLUxyTFF2ZU5TcUFIOXFwN1F0TjV6Q0h6bnlNTFVqOWdqTHhicjMtc2dEOVJwMERNdEpzMlYyWG9uZmwxM3daWFExUHhzTWd2X1VIYklMaFlIQ0NYRzhmVVVlalJucnlLZFhVYmxkemZ3SThDLXFGWXBsZXFUa9IBjAJBVV95cUxOcm54ZDNjd1VRdzRtSmNNTnhvYWFNUmVJZ1FWU2xsa21OSzBtOXIycTF0dzhnTFFWbkprSUNRRDdMaTRvZTVDbnVNRkI1bGE0UUZTM2NBS0Y5NUk5VnIyQk1XTDNkMFVGMTVLd1NLcGZ0aC03MHVWTHoySXZ3bDVOOGZHOWJ6TEcwWEhfbEZJUzdZZG5MV0dkb1F0WVFlWDBMVE5pa0VkakxfcThHc3Zhd2ZsRldUS2RTeDQ2QmEyVGlMQW9HdFJNaHVvcy1vMFVyQkRVSUFGSWJwd2p6X3NlUmplOGpmR19fMzUyWWIyTHFnM3QxdXI1dC0wX0dKRWUydWhFcV9QN0oxZUNo?oc=5",
-   "source": "News24",
-   "date": "2026-11-17T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "$1,000",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "UPS to acquire Australian healthcare specialist Smartway Logistics",
-   "ko": "UPS, 호주 의료 전문 기업 Smartway Logistics 인수",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONlZiOXp5ZnhFdTlIZ2lpMWp1Y2dFM0N3QzVLazN0ejM0N1hxdENUaEpSWG9ZVVVmTzhjc2dqa1NTQUpOZUdfV0JfVEJ4ZjlmM1dWTHdhaEdaaXUycVN2TE1OMnRSRWlTUDJPYXByTTMzOW55cjBJRFlCckhtamtBemoxWDJJSTllVFY2djNHTGY2LUhKMy1Xckk3YTBIeklmNVE?oc=5",
-   "source": "FreightWaves",
-   "date": "2026-11-17T08:00:00+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Union urges protection of Australian timber manufacturing amid import investigation",
-   "ko": "노동조합, 수입 조사 속 호주 목재 제조업 보호 촉구",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZlBVbEk0S0p4akE2cVJoR05menV5M2JEZUhrbWJhdDhyZERnak5YMk1jR1JiU1lwREFFamRsd2ZMSHIwV2JROG1FaGY2ZlVfY19DNzlBaFdnM252VWhDU2ZHS3NYUk9YRnNkVUkzZFBvMFIwSkFYU0JQY1hPdFpzRXZWYWU4MUxEOGN2MmVuUlJxdWR2aWFSeTFDUWdnWTAxVFM5NVZIWUxFM0t0ODVxS3JjWFFWUEdaVzVuS3BSTS1BclRoZGc?oc=5",
-   "source": "Australian Manufacturing",
-   "date": "2026-11-17T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "UPS to acquire Smartways Logistics in Australia, New Zealand",
-   "ko": "UPS, 호주 및 뉴질랜드의 Smartways Logistics 인수",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEhjN3dHb1JDbUFGWHBmNlY5bThDUVlOX2lqcFRWUFZJT1VJMWNqZ1QweG5aNi1zT1JHVHk0eVVqT2xmVzRINlkzdU01Z0dQWndSZUJmSVM3dzRYR0xaVHlKSHhJcWpyX28xdXNXVnBCUi03QzU3aFgydExiZS11SVZDdXE3aVFhX1N2Yi1ZekRYWWt0QUxzSVFpMmp6a3ltMk1MSWRyWHhkSS1fV3Q3RUx3QUlJN3M?oc=5",
-   "source": "Investing.com",
-   "date": "2026-11-17T08:00:00+00:00",
-   "cat": "logistics",
    "stage": "",
    "amount": "",
    "region": "",
