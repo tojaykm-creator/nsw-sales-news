@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:46:54.261229+00:00",
+ "updated": "2026-12-17T23:40:41.533527+00:00",
  "items": [
   {
    "title": "Maersk Australia Lifts Warehouse Throughput 25 Per Cent With Zebra",
@@ -308,6 +308,18 @@
    "source": "Architecture & Design",
    "date": "2026-12-02T23:00:03+00:00",
    "cat": "logistics",
+   "stage": "",
+   "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "An Australian warehouse worker spent more than 30 years with one business without disciplinary action bef",
+   "ko": "한 호주인 창고 직원은 징계 조치를 받지 않고 한 회사에서 30년 이상 근무했습니다.",
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPQVVVNVhiRkVtdXpfblFuRlo3YXhqS1VVR2pWR1d4VDBwbHRmNEdDQW1XUU42WWhRNm9DZnl6T2g5TU44cFB1ZGtKNUpHa01zbjB0cWNlZ3VZSVlFcXRJZnA3QklLRUlHSzZzRGxBa0Y1LVR6VTZwN1I2Ml9FUkV3MXVPaDk3Ul9keUU0MVBqRlpBMi1DZjFnRnlSZ1p0bGRMazBNSnlrUVB0YlFiaGo0LU5HTW1ETVIwWTBOZFdEeXpHN2RaVERraGxGSUNOZTVpMHdkcDBNV1RNUzVsQ25SeGpSS3FuUnpYUFFpU0hqN29aRkZkUVFHdW1oYU9BclU4Ml9sN2t0eVRtOWdQNEhLUTVtMWdJNDkxZGUwY2t5OXdJU0N2MHpyNGFtVTJwMXQ2Nm1zbEpNLVFEd0ktZ3BnRElkMWcxY0toLXBDcWcycldWMVpuZGpUVFhJUU5ETkxEZkJkTGRWVFpWZUR4YXpKd0FfclFyYUsybWZxc3FHemNSQndCWWZWTk10RUR4RWZWcDVsUVBB0gGbA0FVX3lxTE11bkhMZnRQdXZxOVF1WDRnQm9pdEh4LU1hX280NzZlbHVvZXRSTGIxaTg1aC1MZGtfNFBQOG84OUlRRkFwRmVXYkxGeU5WdHNQQWlQSkJWS1d0aUU3SWk0M3A4ODd0NlNIWUxPTkZjaGNFSm94LXh0LXY4R0h1cE16T3RCaGw3Y1BkamxwM1NueWZyVUJqdTRSR0wtNUJuNERjNE9hdVR1MHkxNDlZNjhJY3BFclJhcnh5RXJzZDlGYkQ2NDBRRnB6NEFnNndlOXROWWoteVNOYmI1eFF6cW9zdGh6V2NfM0tYcVJ6UzVrbjN3TzNub25yRzBkSllkRS1SZkx3NDNJZ1d3aDlUU1ZpdEFsWFhBenBkelREYURIeUcyVXF3WHZKRUl3SVlySFdPLTAwQ19rdk1VQmtjR2xrUll4VjVMWW9fQWN3dWdXM1d1QXJyb0l6WWhmcXhoY3U3ZTZFV2RCb3F1ZTV5ajNRMms0SVNEd21US0s4bkxHcU81VkF1VG04ZVU0NFdlX3BRR2tKTkttRTVtYw?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-02T08:00:00+00:00",
+   "cat": "invest",
    "stage": "",
    "amount": "",
    "region": "",
@@ -992,30 +1004,6 @@
    "source": "Infrastructure Magazine",
    "date": "2026-11-18T01:38:08+00:00",
    "cat": "logistics",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Australia Post banks $110m for distribution centre",
-   "ko": "Australia Post, 유통 센터에 1억 1,000만 달러 투자",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEFHSDA3R1F4Nmowa05aYzVxUHpxV2FIQ3UyelNlc05YTHNJNnNEbkU4cFpobHBlYWpqZVU1TjlOMkhoaUMyRTZpUl8xYm5XVE9aR0NUNzRnQkZiN2x1bkY0UG1fTHRxWHdCcHVrUERleDhoc2daQjVhX2VGbktKTUVjSm1FVWtZcjRnRXlRUQ?oc=5",
-   "source": "realestatesource",
-   "date": "2026-11-17T23:28:50+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "$110m",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "AI expected to make more warehouse decisions autonomously by 2028, MIT study finds",
-   "ko": "MIT 연구에 따르면 2028년까지 AI가 더 많은 물류창고 관련 결정을 자율적으로 내릴 것으로 예상됩니다.",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQzlzbE92VlFncm1LUlhsUjlubFF5dnpWM3pPVjZFS1hLUTJQQVN0VkpUbHQweGJ5Yi1VSG1zOU5XVy1EbUQtOTJDVHZXaF9SYmw0OTdiTDlIdVdmaFJJU1NnTTJRMUI0YWVMUVZaSEtESTBhR0NYVHZycVNlbWE2UFZNOHY0ZENzU0kxeU5hVHF4UnA0UEFGZEppa2JFeFIxdmo1am1Md1FBaTlPQlRsUVFLWGNnX0xwbUFSTlNZSDNFX0k?oc=5",
-   "source": "Australian Manufacturing",
-   "date": "2026-11-17T21:00:52+00:00",
-   "cat": "invest",
    "stage": "",
    "amount": "",
    "region": "",
