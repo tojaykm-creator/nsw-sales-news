@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:40:41.533527+00:00",
+ "updated": "2026-12-18T05:30:14.340976+00:00",
  "items": [
   {
    "title": "Maersk Australia Lifts Warehouse Throughput 25 Per Cent With Zebra",
@@ -83,6 +83,18 @@
    "stage": "",
    "amount": "",
    "region": "Sydney",
+   "v": 3
+  },
+  {
+   "title": "New values fixed for import of live animals from Australia",
+   "ko": "호주산 살아있는 동물 수입에 대한 새로운 가액 고정",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHpIc2ZTOTVxY21RRFZEdEhZZGxuX25OU3BMUHhNUDFkWkYtV3VLYUc5b19tcVFSVERvNVpyeEw2NmIxRDRvX3MzcVZYbXBoNDNlTWRrU3VNMENZeTc5cF9aOTNzc2Z4MkhzVzZubUM1QkFIazU0N1REd3Jub1J3eW8zMjYwQnBYLTR4T1RlT0lZNGxQY0FwVmhIa2R5SDTSAVZBVV95cUxQamlSYWt0S2tZRDhvZXE2bnBZM3FPWUR0S1p6Nm04ZTFJVlpBWG5Wa3hDaDh5TUp2aVBaS0ZlOHpxZWJfbFQ3NnQ0Z2ZNTXBOZ2EtQVpmQQ?oc=5",
+   "source": "Business Recorder",
+   "date": "2026-12-14T00:13:31+00:00",
+   "cat": "trade_flow",
+   "stage": "",
+   "amount": "",
+   "region": "",
    "v": 3
   },
   {
@@ -991,18 +1003,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdTBvNXNaU2JiVUlBU0RxZFJEVnhCVFk1VTM3WjVWQmJ3YlhXeENOdDJ4YXJXdndwdWVFWkxhNVZIdW1wc2REQlViWVpJVkhvaXloZ3NzYnZ0ZUtmb2dQaGhUSUhHekVZc3FRbEhGSUxpaXJ3TUdzLUhqcHM0a0lWM1B5ZjFHcVRSRGxzVDVvM3VrWnQ0dmV0SnJzb1QyNGNySmJxSTdDNlRTOXJIVGlmMjBxdw?oc=5",
    "source": "Cannabis News Australia",
    "date": "2026-11-18T07:28:58+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Coordinated planning key to wind turbine freight task",
-   "ko": "풍력 터빈 화물 운송 작업의 핵심인 조율된 계획",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUFGWlFXS1ZZUHlRcW1ROGhCQVdReEhiblF6Znk0dl9oQ3lMUk5NNk44eENlWjRHX3JRcHBzcE4ycUJaZU1rZ1k0YmRNM0RvS3BZeTBlSVNvU3B4dVNnQkhJaTRaRi00d1JSbXVUS0J0d2JuR0ZDSmtzdWlmUFZCNEVOdVJtT09DVWVOcFU1eDlFZE1nME9kVUhjZTVwdw?oc=5",
-   "source": "Infrastructure Magazine",
-   "date": "2026-11-18T01:38:08+00:00",
    "cat": "logistics",
    "stage": "",
    "amount": "",
