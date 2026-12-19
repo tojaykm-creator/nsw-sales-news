@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:22:41.156369+00:00",
+ "updated": "2026-12-19T14:16:14.445007+00:00",
  "items": [
   {
    "title": "Röhlig Logistics breaks ground on Brisbane Airport hub",
@@ -214,6 +214,18 @@
    "cat": "logistics",
    "stage": "",
    "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "$26 million in grants to shift freight to rail and sea",
+   "ko": "화물 운송 수단을 철도 및 해상으로 전환하기 위한 2,600만 달러의 보조금",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHJIWTJSRDF6bmJjTENXZnB3ekFLdTdZUFQtTFJIR0k2eWFtZmxFaFk1VFBxNDRlYzF2b2Y5cU5wcXFLSGVNVUZoY1UzTjVZUWdHZ2l0WGtqSWNYU0I5eWRVajFkck5jbzNwSktaMlljTDFkd3lqbDRjeE5nblNVSzVqcnd4aFAzU2N3amczMmluclpVVDZtWWZCaw?oc=5",
+   "source": "Logistics Magazine - Australia",
+   "date": "2026-12-09T23:16:42+00:00",
+   "cat": "logistics",
+   "stage": "",
+   "amount": "$26 million",
    "region": "",
    "v": 3
   },
@@ -933,66 +945,6 @@
    "date": "2026-11-20T01:00:00+00:00",
    "cat": "trade_flow",
    "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "US investment manager Realterm snares container storage site near Port Botany for $22.2m",
-   "ko": "미국 투자 관리사 Realterm, 보타니 항 인근 컨테이너 보관 부지 2,220만 달러에 매입",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmMwVVJHdW85VDRnQ0xrWDBfem16QVJyOHlaOTZBUERzOXYxYk80ZDJ1bU41VlQzdkY4eDdCUEZsN2tfdi1CV2Y3WkRVRXhDUXByQzhQOHBDQTk0Y2ZaMlotQlZ4VmdwcWdSZVZfYUFnMnpqYVpzWUJQZkZKV0dlMVI3cUViTkFDZ2c3YzFGX3AwQmt2eWlZSU1QVVZka1E3eHZHYnBSN2VtMnJ1T3BYVG5VdWNRcVl5dy1tYzljMWM5R2hHcHMxbzBnbm4zU3VXNnpN0gHfAUFVX3lxTE52TkdDelZmc3RMZ0NGTW9GR1ljZ3I2NmpBU3MyTTRrOGthYnM2VVRXLVRmZU9XZzVqSmVpRGYyV21aS2FzaWFPaEkzYVJPeERjMGlkSEdWX1pCWkZNblZDSFVUR09QWlNoZjBxdGRJTWdUT05XTVpCcklDXzU5M0xIcjNnYzBtX0F0eUlUeUNJbG1RZldVckxJWjljRTBkVS1zYUw3b1RFXzVuVjNXLUFhWFNBYW51X2pocFl0VEJWdzhOdFZkc21DcmctZ2FNMUtwRzlESG5zSmZVTDJWZkE?oc=5",
-   "source": "Business News Australia",
-   "date": "2026-11-19T08:00:00+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "$22.2m",
-   "region": "Port Botany",
-   "v": 3
-  },
-  {
-   "title": "Clean Freight Council launched in Melbourne",
-   "ko": "멜버른에서 친환경 화물 운송 협의회 출범",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUThQRlNPNEphOFlMR2ZQenY4czBKcHRVbEtlcWEtQmx4ekxyTldfbVZrOE1YbDYxMlA3eDRiUDRMTEZ4Szl2V2ZJblEwc3drSDdkN3VZeWk2YjV0ZW9TdDFJbHVudXozNU1reWpxUzd1a3cxZ3pITGFoTE1HVUNxUk11VklQcnZma0cwZThxeTl5ek43X2pEWkV3OFo1SDDSAa8BQVVfeXFMUDBpcVNFYWdtRFhVcjFYdkNJWUxnR01HVjZrSktVeHAtYm00T2JGZGhTYjNDcjg2RldWN2N1dkRRVlh2dEREM1lvUDUzbDJ1djZnWjhmalVjSE9lTHcwa0dYTXVIcWl6OHA3aC1rRllnT05XT09TNHdvYzliTGNtTUZ3Y0d1NzNydE9tY0wwaFkyUGhYdGdUQ3pFVTNDOGxTQWFNNkdEb055VFdnQkJ6Zw?oc=5",
-   "source": "Daily Cargo News",
-   "date": "2026-11-19T07:06:57+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "",
-   "region": "Melbourne",
-   "v": 3
-  },
-  {
-   "title": "Clean Freight Council launches across Australia and New Zealand",
-   "ko": "호주 및 뉴질랜드 전역에서 친환경 화물 운송 협의회(Clean Freight Council) 출범",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzJ5MGdQclF6YjNvd0JPTnh4MDNvRE9mMUk0RnB2dldjSmpRWFA5UTV2SDJINkFCcTlWeXQ2UTN0U2JzY0Nyb3ZDVWJ5eEU3VkVpdzNhRDhSNTVjZlBaWFNOYUJnVzB6OV9RUHYzZF9iWkpXQndLcFdvVDE5NjJlbTRVNHNmMnRKUGdHemh5MzFzUDdaZVplMk83Qjc?oc=5",
-   "source": "TransportTalk",
-   "date": "2026-11-19T07:00:00+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Your customers are using AI to shop. Your fulfilment should keep up",
-   "ko": "고객들은 쇼핑에 AI를 사용하고 있습니다. 귀사의 주문 처리도 이에 발맞춰야 합니다.",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGJ5enB1SnpFODBhSnpEUE0zb0lvQW10WDBENXJCNnhlNVdWZDFBdmltclpsQi14bm5TYWdLZVNiNmxJNkNsZVFBYVh3aVh0ZHM4bW5yQlowVHV4cTk0YXBIRk5jNXFNQ0VRcnRQZG9renNJMHZUWS1PWjhyS21nbEc5ZWNxT016amRFZ3QxeExaaFRJWThWcndhZEdscDNKYjJ5eVJweEFlNHhqQmZz?oc=5",
-   "source": "Inside Retail Australia",
-   "date": "2026-11-19T06:45:52+00:00",
-   "cat": "retail",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "VTA rolls out reform plan for truck driver shortages",
-   "ko": "VTA, 트럭 운전자 부족 문제 해결을 위한 개혁안 발표",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRk1mUzlqZ1U1bWFqR0c3d0Y5a1NqdmpXalI4Ny1hdTE1cG9sWnVZQVJCWFpnMFJFOUVLUHNvbTFoQncxS2F2SzVkNldSZmVoRzdJZjNkdmNvRmtNeHowdXV5VTBOckFzMFpTVFFyM2VTN0M0TXJYY2RlVlRJQjlWRzRCc09SQmZjNS1IZ08tSWE?oc=5",
-   "source": "Big Rigs",
-   "date": "2026-11-19T02:50:39+00:00",
-   "cat": "law",
-   "stage": "Announcement",
    "amount": "",
    "region": "",
    "v": 3
