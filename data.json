@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:00:56.699425+00:00",
+ "updated": "2026-12-21T19:04:12.504067+00:00",
  "items": [
   {
    "title": "Choi Yun-beom, CEO of Korea Zinc, Expands Resource Diplomacy Across the U.S., Australia, and Peru as Company Accelerates Securing Mines and Smelters",
@@ -250,6 +250,18 @@
    "cat": "logistics",
    "stage": "",
    "amount": "$26 million",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Maersk Australia lifts warehouse throughput by 25%",
+   "ko": "Maersk Australia, 창고 처리량 25% 증가",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGVMRXROWkhaa25HRXNKRkZXd2xZczJQbmtVbmEyLXRhdkJVNmNncUFYVUVEVWtBeUFQdkdiajAxeDN6UWxITDZZSjAxcS0wZmJFNE1UY0NPdk1VU0VWX2tJbUtweGowcUF0VG94WE8xS3c5R1RTMjVyMWtjV1NKTWVJQ2N4OTVfRVJBNw?oc=5",
+   "source": "Australia",
+   "date": "2026-12-09T08:00:00+00:00",
+   "cat": "invest",
+   "stage": "",
+   "amount": "",
    "region": "",
    "v": 3
   },
