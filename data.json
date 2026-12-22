@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:04:12.504067+00:00",
+ "updated": "2026-12-22T01:30:37.782502+00:00",
  "items": [
   {
    "title": "Choi Yun-beom, CEO of Korea Zinc, Expands Resource Diplomacy Across the U.S., Australia, and Peru as Company Accelerates Securing Mines and Smelters",
@@ -166,6 +166,18 @@
    "cat": "korea",
    "stage": "",
    "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "MinRes closes $1.16 billion POSCO lithium deal",
+   "ko": "Mineral Resources, POSCO와 11억 6,000만 달러 규모의 리튬 거래 체결",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xODVBOTJGX3FZWDItNmI3bzg0NW5fM2syWUVOQmhJM3VqSElDd3BHbC03S3RUVVg1SXZLandwcUU5d0kzYVRlc0Vfc09WbXFBY1RfV0dWZzNBai1lNkNLdzVjVzdtNzcyWk95MjdTTThzY1lxOTRZ?oc=5",
+   "source": "Mining.com.au",
+   "date": "2026-12-11T08:00:00+00:00",
+   "cat": "korea",
+   "stage": "",
+   "amount": "$1.16 billion",
    "region": "",
    "v": 3
   },
