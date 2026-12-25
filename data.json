@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:30:53.470559+00:00",
+ "updated": "2026-12-25T06:10:57.927231+00:00",
  "items": [
   {
    "title": "Trump's 30 per cent lamb tariff threat looms over Aussie farmers",
@@ -93,6 +93,18 @@
    "date": "2026-12-17T00:04:26+00:00",
    "cat": "invest",
    "stage": "",
+   "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "‘No plan B’: Cyber attack exposes food supply chain fragilities",
+   "ko": "'플랜 B는 없다': 사이버 공격으로 드러난 식품 공급망의 취약성",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFFJZTMxX2JIRU14NzFyU2Y1aW9vc0pNYnBQeFNEaDRLdmhhOWJhdkRZcENNa3gwV0FEeDVMNkpXeXZRYnpNdFZRWVpnT0FOWlJDckswd0RrNmJCMDU5bnM4bURtRjdMUDZhWXBLemFzdU1ZMlMwbDFYU2k5TFdUekhtWGYzTEdpc29hY3FNQ1FLakZhaXZIVVo0Yi03UUlWQ1BjaW5WeDNuajhtVUpsRllSQmk0b2dqazVmN2xVQjVuYmI3LU9pbElLVmZ5dnJwOWJUbWl3anpERGt4V19GcTE4MEFpM2xJQmZva0l4S3dOZDNoWHFwaWgtSQ?oc=5",
+   "source": "The Weekly Times",
+   "date": "2026-12-15T18:02:42+00:00",
+   "cat": "logistics",
+   "stage": "Announcement",
    "amount": "",
    "region": "",
    "v": 3
@@ -863,18 +875,6 @@
    "stage": "",
    "amount": "$300m",
    "region": "Sydney",
-   "v": 3
-  },
-  {
-   "title": "India’s exports hit record $863.1 billion in FY26 as FTAs boost trade with UAE, UK and Australia",
-   "ko": "FTA로 UAE, 영국, 호주와의 무역이 증가하면서 인도의 수출액이 2026회계연도에 사상 최고치인 8,631억 달러를 기록할 전망",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXVpVkxRZnZJeGxYZ25Bb05GRlNCRThCbXNaRWpxSlRhNlItZTJ4SGNkOC0tbzNvRF84SDBpVUZZRldfM1FBazdZWExaQVhnZjNOXzV3OW5YaG1oYUxlVzZ4QWFRX0hTWVZJLTdyejdWemNFX3JwMUtDREt0OWJxQWx5dkhHeHFKWEFZUk9OWG1wUXZnb2Y2cEZsOF9nVXpnck02TDkxelZMSnNGQm82X3dpWEN4VUl6NEtv?oc=5",
-   "source": "DD News",
-   "date": "2026-11-25T06:02:23+00:00",
-   "cat": "trade_flow",
-   "stage": "",
-   "amount": "$863.1 billion",
-   "region": "",
    "v": 3
   }
  ]
