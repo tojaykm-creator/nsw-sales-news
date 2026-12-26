@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:14:58.996281+00:00",
+ "updated": "2026-12-26T18:11:13.423757+00:00",
  "items": [
   {
    "title": "US Trade Panel Recommends Higher Tariffs on Australian Lamb Exports",
@@ -47,6 +47,18 @@
    "stage": "Approval",
    "amount": "",
    "region": "Melbourne",
+   "v": 3
+  },
+  {
+   "title": "Retail collapses expose supply chain networks built for a market that has already moved, TMX Transform warns",
+   "ko": "TMX Transform, 이미 변화한 시장을 위해 구축된 공급망 네트워크가 소매업 붕괴로 인해 드러나고 있다고 경고",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNDFKZC1KckY1SjNsRnRMbmwzTHVXbVZHXzNOVGRDeTZRaW9fOUFuYjhRVG5UemtobEtQTVBFOExhSGtSdXQyalZSUjRsVFhUTW5sZ2pQOWxNeXNwNjZaaDJWeUx2M0NhdEc1c1N1aXl4d0ZybUdTck5NRXlyaUNHLXlJTDBlSHE5bWpXVDdVSDd6WEtaVDhmOXo1cGxsdG53aXZMVzBkbTd0bkI5UGJYNVhSN0VySzJNQ3pvUVJYUTdYM0pSenVvRlc0RXlCaWFyYU94WkdIeHZnQ21zaXdRUWpoOA?oc=5",
+   "source": "Logistics Magazine - Australia",
+   "date": "2026-12-21T04:22:56+00:00",
+   "cat": "retail",
+   "stage": "",
+   "amount": "",
+   "region": "",
    "v": 3
   },
   {
@@ -754,54 +766,6 @@
    "cat": "invest",
    "stage": "",
    "amount": "$50 Million",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "China plans Antarctic runway as Australia signs logistics agreement",
-   "ko": "중국, 남극 활주로 건설 계획... 호주와 물류 협정 체결",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlNYZkRzVFFpOTZ4N2V4LVZNZzR6ckZUbjFFcXI1TldTQWVBWWRMRFNWelVXVU5kZVp4NF96QUQ3VENIbmZsdnpfOER6X0h5ZzFwX1BzZVI3WlIyLXJyV1A4eF9KRlFvY2RZRWdzRDExYVpENURObDQ0eFE0ZUJiSTF5T015RzlsZDZ6S1BtM0gzdzNtMjZyQ3BRdmR6QkxfcWt1SmJLREU?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "date": "2026-11-26T18:00:00+00:00",
-   "cat": "logistics",
-   "stage": "Announcement",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Brookfield Expands Australian Logistics With Two Projects",
-   "ko": "브룩필드, 두 개 프로젝트로 호주 물류 사업 확장",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS3BvYVptSmhwTndzUzk3R3lLd0gtZTkyOVZVdnNZZ2hEOGc3dFB4aFA5VGRrWVlZYlhfZ0xJMVRzMnVoRXQ4SUNWalJWV2VfNGt3RjZPcnZURTIxbXc0cG9nUnNsSlpGUXhnQ1RiX3FQb044MUhhX0JacFdHMnI4R2RLRy1oYmtCa2Z6WTZDVQ?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-11-26T15:11:19+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Brookfield Adds $199M Sydney, Melbourne Industrial Estates",
-   "ko": "브룩필드, 시드니 및 멜버른 산업 단지 1억 9,900만 달러 규모로 추가 매입",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcjBFeUZGdVFlaEEyNVAtam5udUZmM09Sd0h2cy1JVE5GQ2FVZnFBZmt2dDhrNjVPQjliZ0JyNm40OWt0Wk1GU196NDZ4czBDQ0ZmdFdQY3BBcTlqVGZ5NTJXaDh4MHN1SWZrQzlFV1A2cHpyZE1QT0lfbC1pUHNDdGRGeU1MZElUOVBhMjJucFhTRlpzaXZTUWJJaV9LbUF3U2hBcDlQNDVoR1hNOFg0cFkzMHFLN21sOUtIUHExTUU0TUlaWGFrMmpn?oc=5",
-   "source": "Mingtiandi",
-   "date": "2026-11-26T14:40:37+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "$199M",
-   "region": "Sydney",
-   "v": 3
-  },
-  {
-   "title": "Brookfield to develop A$300m Australian logistics estates",
-   "ko": "브룩필드, 3억 호주 달러 규모의 호주 물류 단지 개발 예정",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUN5VUtBQWdENmZqQ3RrcmFTazZHZXQzdzU1MWNIelZ3d0Nuak0xcWUxU0UwT1Jualo3dldrdlo3eWUtUVptYUM1UkhqU1BHTFFpSUFramhia3MzY0ZMcWtmcDUtU25fM0w2OWdPdXo5R1RkbU4yWnNKVTJ5T0hNT2doZWUxdFRPdzEyQ2FTVFNsb1NpblY3WUc1ZmlSajhzVzlIQ3JQdGI?oc=5",
-   "source": "IPE Real Assets",
-   "date": "2026-11-26T13:58:13+00:00",
-   "cat": "logistics",
-   "stage": "",
-   "amount": "A$300m",
    "region": "",
    "v": 3
   }
