@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:55:01.296731+00:00",
+ "updated": "2026-12-27T16:16:44.237687+00:00",
  "items": [
   {
    "title": "US Trade Panel Recommends Higher Tariffs on Australian Lamb Exports",
@@ -10,6 +10,18 @@
    "cat": "trade",
    "stage": "",
    "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Saffioti says WA’s surplus intact, defends timing of $3.1b freight rail buyback",
+   "ko": "사피오티 장관, 웨스턴오스트레일리아주의 흑자 규모는 변함없으며 31억 달러 규모의 화물 철도 매입 시기는 적절했다고 주장",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWXRqUl9DOGNRTTZjYzExYlItNk1SeUJrY3FPdS00bkZJVzBzS2RIRk5aTXdHSGVQaTdXa3hBN192engwZndjX3ZRTlJlZEItVDAtclZLUUl3RFJTcXE0OVFxYlZrdkNBYXR3emVtUDN1ZVBCZHFxa0dSR2FFQVBsRHpzVkdDUFpaNEVpbkxJZjFJNTZXV2QwWWpGWk8wNkdaT2FINzJQVTMwYldOTEVybHVVVlBHRGZiM2NKb2E0TmF2TkdNa3QzRE14REVjakRoSW9fSnRoTVdJTzZaRFNkdk1NeHF3b2c?oc=5",
+   "source": "WAtoday",
+   "date": "2026-12-24T05:21:28+00:00",
+   "cat": "logistics",
+   "stage": "",
+   "amount": "$3.1b",
    "region": "",
    "v": 3
   },
@@ -378,6 +390,18 @@
    "ko": "Maersk Australia, 창고 처리량 25% 증가",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGVMRXROWkhaa25HRXNKRkZXd2xZczJQbmtVbmEyLXRhdkJVNmNncUFYVUVEVWtBeUFQdkdiajAxeDN6UWxITDZZSjAxcS0wZmJFNE1UY0NPdk1VU0VWX2tJbUtweGowcUF0VG94WE8xS3c5R1RTMjVyMWtjV1NKTWVJQ2N4OTVfRVJBNw?oc=5",
    "source": "Australia",
+   "date": "2026-12-09T08:00:00+00:00",
+   "cat": "invest",
+   "stage": "",
+   "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Japanese investors make Australian real estate debut with logistics acquisition",
+   "ko": "일본 투자자, 물류 시설 인수하며 호주 부동산 시장에 첫발 내딛다",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUThUOE9JWFVTQk5NR1Rmd3llQ214RmJtRG96SWhiQzJRYU9QSGIxSkF2QUNQajlOM1lrY2xrNzdlWl9nZVRYM3dRMEJLY0xMcmZRY0Z2MlhOQ3YtN2hLdG51UktIVm4yVW9uOU9xNFEtOW5BRi1iOVBMZk1FSmdYUVBXV1dQYXE5NVZVUE9JeElMZHhlQ2pHa1FCb1hZNlN4ZU1sXw?oc=5",
+   "source": "Institutional Real Estate, Inc.",
    "date": "2026-12-09T08:00:00+00:00",
    "cat": "invest",
    "stage": "",
