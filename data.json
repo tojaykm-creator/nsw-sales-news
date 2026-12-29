@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:30:05.729906+00:00",
+ "updated": "2026-12-29T11:08:35.281913+00:00",
  "items": [
   {
    "title": "US Trade Panel Recommends Higher Tariffs on Australian Lamb Exports",
@@ -705,6 +705,18 @@
    "date": "2026-11-30T08:00:00+00:00",
    "cat": "logistics",
    "stage": "",
+   "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "DAFF proposes new general product export charges",
+   "ko": "DAFF, 새로운 일반 제품 수출 부담금 제안",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0dvcHFsUmc0ak5ESWEtanUxZTV5QXE4c3hIdEF6bTZwcWk0X3g1a21uTWhvdldFNDN2ZXZFSFZEdWM3WWNGRXNPRDFENzNZZnRGN2xvRlp5eDdwcXhHbnotT0dCQ2duX29mRmdLZG11eVRHdURNQUQxT3B1Q1Uxb0o2OTFGRk1yZXl3Tjc4RU9OWE9MM3RRWUV30gGqAUFVX3lxTE1qMmVVYnVqTHJyM1ZkTjNKN1gyX250MlVvNmdEak9henRqU05UbHJlRHY0X0FhbC1LM254T0Jma3RJNHRwTGcwX21WcjByTi1yRnJYcE01NkgzeFlPbGVXVHVKN2VPQlpBNEJvMnVlWVZPcEV0ZmtzUW1kcEJpcXZodFE5X01TQlV2dFhJLVhkMUUyRVlHRXZOanE3WVluZkM4SUtFekRkWVJ3?oc=5",
+   "source": "Daily Cargo News",
+   "date": "2026-11-30T08:00:00+00:00",
+   "cat": "trade",
+   "stage": "Announcement",
    "amount": "",
    "region": "",
    "v": 3
