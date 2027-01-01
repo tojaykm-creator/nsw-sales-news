@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:44:40.644866+00:00",
+ "updated": "2027-01-01T08:28:03.671922+00:00",
  "items": [
   {
    "title": "Indias FTAs Drive Export Growth: Shipments To Australia More Than Double, UAE Exports Rise 33% As Tariff",
@@ -82,6 +82,18 @@
    "cat": "retail",
    "stage": "",
    "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Restaurant supply fears as warehouse gutted in $300k blaze",
+   "ko": "창고가 30만 달러 규모의 화재로 전소되어 식당 공급에 대한 우려가 커지고 있습니다.",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0xZU0FtempWVVFybGlmb1Jjb3dWOTZYTzJ6MjczdUo3TDVZbVFPVGJLREVZaW9VY21qdUtZaWhid2hIR1lFOVl6VGVWR3ozd3RsR252VEVrWFZndjRtdkQzNHIyU1V1MWhLV1ZYaFoxVzJZZk1KUmlBeWctSWwweWltMDN0b1N2WmxiMGQ3d2hvN3o5ZHY3bDI4UHN3NVNibzdDUVBQOXhReXNhemk5eWg3emxBYV82WGU5Q1FwMVlDa3o1cEV0dEZhNUNIdjJ3RTJKRnBranUtdVB4T3FKX0d2dXp3RG44aXAxWE1EOFE5OF8wZ2ctRG16Tjg?oc=5",
+   "source": "Adelaide Now",
+   "date": "2026-12-20T08:00:00+00:00",
+   "cat": "invest",
+   "stage": "",
+   "amount": "$300",
    "region": "",
    "v": 3
   },
@@ -620,42 +632,6 @@
    "source": "Architecture & Design",
    "date": "2026-12-02T23:00:03+00:00",
    "cat": "logistics",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "An Australian warehouse worker spent more than 30 years with one business without disciplinary action bef",
-   "ko": "한 호주인 창고 직원은 징계 조치를 받지 않고 한 회사에서 30년 이상 근무했습니다.",
-   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPQVVVNVhiRkVtdXpfblFuRlo3YXhqS1VVR2pWR1d4VDBwbHRmNEdDQW1XUU42WWhRNm9DZnl6T2g5TU44cFB1ZGtKNUpHa01zbjB0cWNlZ3VZSVlFcXRJZnA3QklLRUlHSzZzRGxBa0Y1LVR6VTZwN1I2Ml9FUkV3MXVPaDk3Ul9keUU0MVBqRlpBMi1DZjFnRnlSZ1p0bGRMazBNSnlrUVB0YlFiaGo0LU5HTW1ETVIwWTBOZFdEeXpHN2RaVERraGxGSUNOZTVpMHdkcDBNV1RNUzVsQ25SeGpSS3FuUnpYUFFpU0hqN29aRkZkUVFHdW1oYU9BclU4Ml9sN2t0eVRtOWdQNEhLUTVtMWdJNDkxZGUwY2t5OXdJU0N2MHpyNGFtVTJwMXQ2Nm1zbEpNLVFEd0ktZ3BnRElkMWcxY0toLXBDcWcycldWMVpuZGpUVFhJUU5ETkxEZkJkTGRWVFpWZUR4YXpKd0FfclFyYUsybWZxc3FHemNSQndCWWZWTk10RUR4RWZWcDVsUVBB0gGbA0FVX3lxTE11bkhMZnRQdXZxOVF1WDRnQm9pdEh4LU1hX280NzZlbHVvZXRSTGIxaTg1aC1MZGtfNFBQOG84OUlRRkFwRmVXYkxGeU5WdHNQQWlQSkJWS1d0aUU3SWk0M3A4ODd0NlNIWUxPTkZjaGNFSm94LXh0LXY4R0h1cE16T3RCaGw3Y1BkamxwM1NueWZyVUJqdTRSR0wtNUJuNERjNE9hdVR1MHkxNDlZNjhJY3BFclJhcnh5RXJzZDlGYkQ2NDBRRnB6NEFnNndlOXROWWoteVNOYmI1eFF6cW9zdGh6V2NfM0tYcVJ6UzVrbjN3TzNub25yRzBkSllkRS1SZkx3NDNJZ1d3aDlUU1ZpdEFsWFhBenBkelREYURIeUcyVXF3WHZKRUl3SVlySFdPLTAwQ19rdk1VQmtjR2xrUll4VjVMWW9fQWN3dWdXM1d1QXJyb0l6WWhmcXhoY3U3ZTZFV2RCb3F1ZTV5ajNRMms0SVNEd21US0s4bkxHcU81VkF1VG04ZVU0NFdlX3BRR2tKTkttRTVtYw?oc=5",
-   "source": "The Times of India",
-   "date": "2026-12-02T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "Global manufacturing growth eases in November as supply chain pressures persist – J.P. Morgan",
-   "ko": "공급망 압박이 지속되면서 11월 글로벌 제조업 성장 둔화 – J.P. Morgan",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0pqUTRVOE4xdmo1Y0ZvTDdxVUZhVnB5MW5uTDh1LUlLMkF2dm50SlBwT2hZUE1saEVJNXd4VS1yNG9ndnlqcEJmWjFLN0c3UXlKQ013c1JxSUdqalZudmR6dDhKdmt0LUczTkVaT1BOQzhpc2l3Tkd5ZzJfcDNSS2RHQWkwVW5NbXNTd2VkV3l4N3UzUjdhRXhKYVBzbXB1VVVyVktEMkRSM3M0SXk1elpsdG90STZlcXhvWUh3TmlvWFUyZGd6bnRWNVdsMGc?oc=5",
-   "source": "Australian Manufacturing",
-   "date": "2026-12-02T08:00:00+00:00",
-   "cat": "invest",
-   "stage": "",
-   "amount": "",
-   "region": "",
-   "v": 3
-  },
-  {
-   "title": "IONIQ 5: All-new. All-electric. All-awarded | Hyundai News | Hyundai Australia",
-   "ko": "IONIQ 5: 완전히 새로운. 완전 전기차. 모든 상을 수상 | 현대 뉴스 | 현대 오스트레일리아",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2E3bjJMcURwWUU1TTdkQnZUdTh0Wk1FLXQ3YXBZa3hxXy10SFRDNS1DRW8zMG5MY3dSUVJVVnBCMzk3R2FwOTNlQjZRV0g4YW1kYXZPVlN4eE1FazdpWFdfN3F4aDNrQnVOSnV4VHRyTWNra2czNnRqWUJubm5la3M4QUo4Y1RmNEJqblJlX0tYa3M?oc=5",
-   "source": "hyundai.com",
-   "date": "2026-12-02T02:09:14+00:00",
-   "cat": "korea",
    "stage": "",
    "amount": "",
    "region": "",
