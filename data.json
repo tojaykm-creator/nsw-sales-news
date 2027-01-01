@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:28:03.671922+00:00",
+ "updated": "2027-01-01T17:30:52.707473+00:00",
  "items": [
   {
    "title": "Indias FTAs Drive Export Growth: Shipments To Australia More Than Double, UAE Exports Rise 33% As Tariff",
@@ -202,6 +202,18 @@
    "cat": "logistics",
    "stage": "",
    "amount": "",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "BWP Trust Portfolio Valued at $4.10 Billion, Geraldton Bunnings Warehouse Sold for $12.0 Million",
+   "ko": "BWP 트러스트 포트폴리오 가치 41억 달러, 제럴드턴 버닝스 웨어하우스 1,200만 달러에 매각",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaWlEa3RZZ1JCdV9xbGtYcWNraWc3S2kxR1VrbG1iNkRuek9NbmN2c1lFUTQ1LXNBbUlCSGdTbnJINnBuZFEzalhUdzVmRFRGbTF6TWhEdk1jU296TGZVS21TeThBYWRYLXZPN19kbzZIamMzdWhPSEdlc20weHY4ZG1NYWdvWnRXZnQ4bGJDQnY4N1FIWUtYejhvdEpQQ2xrMXl4MlJ6ZHNuSFlEaDBYQWJnemVuRG5PN2c4QlJNRUl0QzBtbW9mNlI0RnF6dw?oc=5",
+   "source": "Kalkine",
+   "date": "2026-12-15T23:15:02+00:00",
+   "cat": "invest",
+   "stage": "",
+   "amount": "$4.10 Billion",
    "region": "",
    "v": 3
   },
@@ -410,6 +422,18 @@
    "v": 3
   },
   {
+   "title": "Samsung Heavy Industries, HD Hyundai Heavy Industries Vie in Three-Way Race for approximately $3.8 Billion Australian Browse FPSO Project",
+   "ko": "삼성중공업, HD현대중공업, 브라우즈 FPSO 프로젝트 약 38억 달러 규모의 3파전 경쟁",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsc3B3alRFUXhwRjdoV2RGX1dLNEdPc3VBYzROdzdIajhqbDl1T3VCN2ZGdHVtQ2V1SzJuMnBaSEptcnNsWGlqS25iUloyS1VOOFNBOUY5QzRmYTl3WFplOGxrWHlRNFBoZVAtZHhqZDFhVU81Y1E?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-10T08:00:00+00:00",
+   "cat": "korea",
+   "stage": "",
+   "amount": "$3.8 Billion",
+   "region": "",
+   "v": 3
+  },
+  {
    "title": "Hellmann expands freight network in Australia",
    "ko": "헬만, 호주 화물 네트워크 확장",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjRNeU14VHVsbWt3anFLU3V1LUwtOVBxOVNZaktDcDl0ZHp4UEYxbjV2X0hGWUk0SVV2UkZUX1gwODRDMmV5UnJvbXAtS2NyTFpSb0FoNmpybUtQZHFROE9QcUFsaGlqNERKcGRONmRfOFpEbVVkZC1uQU1DWVFlOHozZWVQTUNGR1NtQVVwNXJzOVg50gGaAUFVX3lxTE04TFBVOGxhckVjbVdOV01pdDZqdHNhZGhIaE5YV1RKZnZ1UUh2R01HdGtqVnlmZXc2WHZ0MXNHV3Y1ZThDNmUzTXVlWVlfS0JVeGtDVTJMY1RrZmdHRHRSQW9yMkFVWkVMOFNBWWFyUnRkeW5zZ0h4cUxMVTlwcVZjZmxxZEZFMXQ3ZEhMaUhsQWc0X3NFQmdYQmc?oc=5",
@@ -526,6 +550,18 @@
    "cat": "logistics",
    "stage": "",
    "amount": "A$52 million",
+   "region": "",
+   "v": 3
+  },
+  {
+   "title": "Metcash advances supply chain transformation as revenue hits $10 billion",
+   "ko": "Metcash, 매출 100억 달러 달성과 함께 공급망 혁신 가속화",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjlxaER5bnI5NEhFMU9oc2t1cS1XX2tYUXpvZ3ZjblJZM25URnJnWXBqM2dnQWdBeWJvVVdSS1FsREYtekpwd3FzNWhqOWJnS0lsUEdrLWN6YTdxbzI1Q2FWeDZzM0gydjdINzlTRnI4TmQ5Y09CSTVWQUdCNlI5dUNHS0FvOVB4Zm9XWU1XT2tjbWJod2tXSW9yeElrVVY3Y0UtS2xhWEUtNUlUdXFCLUg5dw?oc=5",
+   "source": "Logistics Magazine - Australia",
+   "date": "2026-12-08T08:00:00+00:00",
+   "cat": "logistics",
+   "stage": "",
+   "amount": "$10 billion",
    "region": "",
    "v": 3
   },
